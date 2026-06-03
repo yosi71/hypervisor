@@ -1,0 +1,43 @@
+﻿C:\Users\yosi\source\repos\GreenVisor\GreenVisor\GreenVisor.vcxproj(67,5): warning MSB4011: "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.props" cannot be imported again. It was already imported at "C:\Program Files (x86)\Windows Kits\10\build\10.0.26100.0\WindowsDriver.Shared.props (366,3)". This is most likely a build authoring error. This subsequent import will be ignored. 
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\GreenVisor.vcxproj(155,5): warning MSB4011: "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets" cannot be imported again. It was already imported at "C:\Program Files (x86)\Windows Kits\10\build\10.0.26100.0\WindowsDriver.common.targets (2087,3)". This is most likely a build authoring error. This subsequent import will be ignored. 
+  Building 'GreenVisor' with toolset 'WindowsKernelModeDriver10.0' and the 'Universal' target platform.
+  Stamping x64\Debug\GreenVisor.inf
+  Stamping [Version] section with DriverVer=04/19/2026,16.55.19.168
+  Assembling exit_handler.asm...
+  Assembling launch.asm...
+  cleaner.cpp
+  graphics.cpp
+  mmio.cpp
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\graphics.cpp(241,9): warning C4197: 'volatile PULONG': top-level volatile in cast is ignored
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\graphics.cpp(411,35): warning C4197: 'volatile PULONG': top-level volatile in cast is ignored
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\graphics.cpp(429,35): warning C4197: 'volatile PULONG64': top-level volatile in cast is ignored
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\graphics.cpp(438,14): warning C4197: 'volatile PULONG': top-level volatile in cast is ignored
+  ept.cpp
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\ept.cpp(620,20): warning C4197: 'volatile PULONG64': top-level volatile in cast is ignored
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\ept.cpp(648,27): warning C4197: 'volatile PUCHAR': top-level volatile in cast is ignored
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\ept.cpp(677,27): warning C4197: 'volatile PUCHAR': top-level volatile in cast is ignored
+  main.cpp
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\main.cpp(656,26): warning C4996: 'ExAllocatePoolWithTag': ExAllocatePoolWithTag is deprecated, use ExAllocatePool2.
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\main.cpp(657,26): warning C4996: 'ExAllocatePoolWithTag': ExAllocatePoolWithTag is deprecated, use ExAllocatePool2.
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\main.cpp(919,29): warning C4996: 'ExAllocatePoolWithTag': ExAllocatePoolWithTag is deprecated, use ExAllocatePool2.
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\main.cpp(920,29): warning C4996: 'ExAllocatePoolWithTag': ExAllocatePoolWithTag is deprecated, use ExAllocatePool2.
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\main.cpp(270,16): warning C4505: 'GvpReadUser32': unreferenced function with internal linkage has been removed
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\main.cpp(272,16): warning C4505: 'GvpReadUser16': unreferenced function with internal linkage has been removed
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\main.cpp(439,1): warning C4505: 'GvpDumpProcessList': unreferenced function with internal linkage has been removed
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\main.cpp(521,1): warning C4505: 'GvpFindModuleBase': unreferenced function with internal linkage has been removed
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\main.cpp(1183,1): warning C4505: 'GvpHuntAndScan': unreferenced function with internal linkage has been removed
+  msr.cpp
+  vmcs.cpp
+  vmx.cpp
+  Generating Code...
+  GreenVisor.vcxproj -> C:\Users\yosi\source\repos\GreenVisor\x64\Debug\GreenVisor.sys
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\GreenVisor.vcxproj(67,5): warning MSB4011: "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.props" cannot be imported again. It was already imported at "C:\Program Files (x86)\Windows Kits\10\build\10.0.26100.0\WindowsDriver.Shared.props (366,3)". This is most likely a build authoring error. This subsequent import will be ignored. 
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\GreenVisor.vcxproj(155,5): warning MSB4011: "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets" cannot be imported again. It was already imported at "C:\Program Files (x86)\Windows Kits\10\build\10.0.26100.0\WindowsDriver.common.targets (2087,3)". This is most likely a build authoring error. This subsequent import will be ignored. 
+  Done Adding Additional Store
+  Successfully signed: C:\Users\yosi\source\repos\GreenVisor\x64\Debug\GreenVisor.sys
+  
+  Driver is 'Universal'.
+  DrvCat task was skipped as there was no catalog file to process
+  
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\GreenVisor.vcxproj(67,5): warning MSB4011: "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.props" cannot be imported again. It was already imported at "C:\Program Files (x86)\Windows Kits\10\build\10.0.26100.0\WindowsDriver.Shared.props (366,3)". This is most likely a build authoring error. This subsequent import will be ignored. 
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\GreenVisor.vcxproj(155,5): warning MSB4011: "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets" cannot be imported again. It was already imported at "C:\Program Files (x86)\Windows Kits\10\build\10.0.26100.0\WindowsDriver.common.targets (2087,3)". This is most likely a build authoring error. This subsequent import will be ignored. 

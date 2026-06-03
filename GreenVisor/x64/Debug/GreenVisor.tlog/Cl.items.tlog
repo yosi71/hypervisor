@@ -1,0 +1,8 @@
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\cleaner.cpp;C:\Users\yosi\source\repos\GreenVisor\GreenVisor\x64\Debug\cleaner.obj
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\graphics.cpp;C:\Users\yosi\source\repos\GreenVisor\GreenVisor\x64\Debug\graphics.obj
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\mmio.cpp;C:\Users\yosi\source\repos\GreenVisor\GreenVisor\x64\Debug\mmio.obj
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\ept.cpp;C:\Users\yosi\source\repos\GreenVisor\GreenVisor\x64\Debug\ept.obj
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\main.cpp;C:\Users\yosi\source\repos\GreenVisor\GreenVisor\x64\Debug\main.obj
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\msr.cpp;C:\Users\yosi\source\repos\GreenVisor\GreenVisor\x64\Debug\msr.obj
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\vmcs.cpp;C:\Users\yosi\source\repos\GreenVisor\GreenVisor\x64\Debug\vmcs.obj
+C:\Users\yosi\source\repos\GreenVisor\GreenVisor\vmx.cpp;C:\Users\yosi\source\repos\GreenVisor\GreenVisor\x64\Debug\vmx.obj

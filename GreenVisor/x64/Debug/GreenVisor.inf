@@ -1,0 +1,62 @@
+;
+; GreenVisor.inf
+;
+
+[Version]
+Signature   = "$WINDOWS NT$"
+Class       = System ; TODO: specify appropriate Class
+ClassGuid   = {4d36e97d-e325-11ce-bfc1-08002be10318} ; TODO: specify appropriate ClassGuid
+Provider    = %ManufacturerName%
+CatalogFile = GreenVisor.cat
+DriverVer = 04/19/2026,16.55.19.168
+PnpLockdown = 1
+
+[DestinationDirs]
+DefaultDestDir = 13
+
+[SourceDisksNames]
+1 = %DiskName%,,,""
+
+[SourceDisksFiles]
+GreenVisor.sys = 1,,
+
+;*****************************************
+; Install Section
+;*****************************************
+
+[Manufacturer]
+%ManufacturerName% = Standard,NTamd64.10.0...16299 ; %13% support introduced in build 16299
+
+[Standard.NTamd64.10.0...16299]
+%GreenVisor.DeviceDesc% = GreenVisor_Device, Root\GreenVisor ; TODO: edit hw-id
+
+[GreenVisor_Device.NT]
+CopyFiles = File_Copy
+
+[File_Copy]
+GreenVisor.sys
+
+;-------------- Service installation
+[GreenVisor_Device.NT.Services]
+AddService = GreenVisor,%SPSVCINST_ASSOCSERVICE%, GreenVisor_Service_Inst
+
+; -------------- GreenVisor driver install sections
+[GreenVisor_Service_Inst]
+DisplayName    = %GreenVisor.SVCDESC%
+ServiceType    = 1               ; SERVICE_KERNEL_DRIVER
+StartType      = 3               ; SERVICE_DEMAND_START
+ErrorControl   = 1               ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %13%\GreenVisor.sys
+
+[GreenVisor_Device.NT.Wdf]
+KmdfService = GreenVisor, GreenVisor_wdfsect
+
+[GreenVisor_wdfsect]
+KmdfLibraryVersion = 1.15
+
+[Strings]
+SPSVCINST_ASSOCSERVICE = 0x00000002
+ManufacturerName = "<Your manufacturer name>" ;TODO: Replace with your manufacturer name
+DiskName = "GreenVisor Installation Disk"
+GreenVisor.DeviceDesc = "GreenVisor Device"
+GreenVisor.SVCDESC = "GreenVisor Service"
